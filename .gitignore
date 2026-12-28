@@ -1,0 +1,28 @@
+# Logs und temporäre Dateien
+*.log
+*.tmp
+*.bak
+*~
+
+# Editor und Desktop
+.vscode/
+.idea/
+.directory
+
+# Persönliche Claude-Einstellungen
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Schlüssel und Zugangsdaten
+*.pem
+*.key
+id_*
+.env
+
+# Gebaute Pakete
+dist/
+*.zip
+
+# Dateien, die die Mod im Mod-Ordner schreibt
+Test_C/**/settings.ini
+luac.out
